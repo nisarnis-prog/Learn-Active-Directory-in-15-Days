@@ -4,11 +4,33 @@
 
 Prepared by Nisar Muhammad · [@nisarmohammed](https://www.instagram.com/nisarmohammed/)
 
-This course guides first-time learners through one Windows Server 2025 and Windows 11 Pro lab. Learn one concept, apply it inside your isolated practice environment, and verify the result before continuing. The lab uses the reserved documentation domain ad.example.com. Windows illustrations are simplified teaching diagrams. Examples show expected results rather than records of a live lab run.
+# 📘 FREE COMPLETE BEGINNER'S GUIDE
 
-Start with the [illustrated PDF guide](Guides/Active_Directory_15_Days_Complete_Beginners_Guide.pdf) or the [complete Markdown edition](Guides/Active_Directory_15_Days_Complete_Beginners_Guide.md).
+## 51-Page Illustrated Step-by-Step Practical Guide
 
-<a href="Posters/Day_01_What_Is_Active_Directory.png"><img src="Posters/Day_01_What_Is_Active_Directory.png" width="265" alt="Day 01 educational poster introducing Active Directory"></a>
+Start from zero and learn Active Directory by building and testing your own isolated virtual lab. Follow the illustrated steps from Windows setup through your first domain, domain join, file shares, and Group Policy.
+
+<table>
+  <tr>
+    <td align="center"><h3><a href="https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/blob/main/Guides/Active_Directory_15_Days_Complete_Beginners_Guide.pdf">READ PDF ONLINE</a></h3></td>
+    <td align="center"><h3><a href="https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/releases/download/v1.0.0/Active_Directory_15_Days_Complete_Beginners_Guide.pdf">DOWNLOAD FREE PDF</a></h3></td>
+  </tr>
+</table>
+
+GitHub’s PDF preview may show an error. If it does, use **Download Free PDF** above or read the Markdown edition below.
+
+<a href="https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/blob/main/Guides/Active_Directory_15_Days_Complete_Beginners_Guide.pdf"><img src="Guides/Beginner_Guide_Cover.png" width="228" alt="Cover of Learn Active Directory in 15 Days, Complete Beginner’s Guide"></a>
+
+**[READ THE COMPLETE MARKDOWN GUIDE](Guides/Active_Directory_15_Days_Complete_Beginners_Guide.md)**
+
+### What’s inside the guide
+
+- **Build your own Active Directory lab** with Windows Server 2025 and Windows 11 Pro. Follow the installation and configuration steps for Hyper-V or VirtualBox.
+- **Configure Active Directory and DNS.** Create organizational units, users, and security groups, then join a Windows computer to the domain.
+- **Set shared folder and NTFS permissions** and configure and verify Group Policy.
+- **Follow the complete 15-day learning roadmap**, with a practical exercise in each chapter, troubleshooting scenarios with diagnostic and resolution steps, and a command reference.
+
+The lab uses the reserved documentation domain ad.example.com. Windows interfaces are simplified teaching illustrations. Examples show expected results.
 
 ## Who this is for
 
