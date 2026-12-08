@@ -104,72 +104,62 @@ Original educational documentation and posters are available under [Creative Com
 
 ## Bonus 01 - Learn DHCP Server
 
-![Status](https://img.shields.io/badge/Status-Available-brightgreen)
-![Version](https://img.shields.io/badge/Version-v1.1.0-blue)
-![Cost](https://img.shields.io/badge/Cost-Free-brightgreen)
+<table>
+<tr>
+<td width="30%" valign="top">
+<a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">
+<img src="Bonus-01-DHCP-Server/Assets/DHCP_Guide_Cover.png" width="260" alt="DHCP Server Complete Beginner's Guide">
+</a>
+</td>
+<td valign="top">
+<h3>DHCP Server - Complete Beginner's Guide</h3>
 
-### DHCP Server - Complete Beginner's Guide
+<img src="https://img.shields.io/badge/Status-Available-brightgreen" alt="Available">
+<img src="https://img.shields.io/badge/Version-1.1.0-blue" alt="Version">
+<img src="https://img.shields.io/badge/Cost-Free-brightgreen" alt="Free">
 
-Continue your Active Directory learning journey with a practical,
-step-by-step guide to Windows Server 2025 DHCP administration.
+<p><strong>From Zero Knowledge to Hands-on Practice</strong></p>
 
-**The complete DHCP study guide is now available for free.**
+<p>Learn how to install, configure, manage and troubleshoot DHCP Server using Windows Server 2025 and Windows 11 Pro.</p>
 
-| Guide details | Information |
-|---|---|
-| Version | v1.1.0 |
-| Pages | 25 |
-| Chapters | 23 |
-| Troubleshooting scenarios | 16 |
-| Educational posters | 10 + final CTA |
-| Server | Windows Server 2025 |
-| Client | Windows 11 Pro |
+<p>
+<strong>25</strong> Pages |
+<strong>23</strong> Chapters<br>
+<strong>10</strong> Visual Lessons |
+<strong>16</strong> Troubleshooting Scenarios
+</p>
 
-### Free learning resources
+<p>Includes practical labs, PowerShell commands, DHCP relay, failover, reservations, backup and recovery.</p>
 
-- [Read PDF Online](Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf)
-- [Download Free PDF](https://raw.githubusercontent.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/main/Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf)
-- [Complete Markdown Guide](Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.md)
-- [PowerShell Command Reference](Bonus-01-DHCP-Server/Guides/DHCP_Command_Reference.md)
-- [Lab Validation Checklist](Bonus-01-DHCP-Server/Guides/DHCP_Lab_Validation_Checklist.md)
-- [Troubleshooting Reference](Bonus-01-DHCP-Server/Guides/DHCP_Troubleshooting_Reference.md)
-- [All DHCP Lesson Posters](Bonus-01-DHCP-Server/Posters)
-- [Explore the Complete DHCP Learning Section](Bonus-01-DHCP-Server/README.md)
+<p>
+<a href="Bonus-01-DHCP-Server/README.md">
+<img src="https://img.shields.io/badge/Explore_Complete_Guide-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Explore Complete Guide">
+</a>
+</p>
 
-### What you will learn
+<p>
+<a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">
+<img src="https://img.shields.io/badge/Read_PDF-00897B?style=for-the-badge" alt="Read PDF">
+</a>
+<a href="https://raw.githubusercontent.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/main/Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">
+<img src="https://img.shields.io/badge/Download_PDF-374151?style=for-the-badge" alt="Download PDF">
+</a>
+</p>
 
-- DHCP fundamentals and the DORA process
-- Static vs. dynamic IP addressing
-- DHCP Server installation and configuration
-- DHCP authorization in Active Directory
-- IPv4 scopes, exclusions and reservations
-- DHCP options and DNS integration
-- Client configuration and lease management
-- DHCP relay and multiple VLANs
-- DHCP failover and high availability
-- Secure DNS dynamic updates
-- DHCP backup, restoration and migration
-- PowerShell administration
-- Real-world troubleshooting
-- Production security and best practices
+</td>
+</tr>
+</table>
 
-### Hands-on practical lab
+---
 
-This bonus continues the original Active Directory lab using
-DC01, CLIENT01 and the ad.example.com domain.
+## Upcoming Learning Resources
 
-Advanced exercises require additional isolated lab infrastructure.
+### Active Directory Interview Preparation
 
-Procedures were reviewed against official documentation.
-Live Windows Server lab execution was not performed.
+A comprehensive interview preparation guide covering Active Directory,
+DNS, DHCP, Group Policy, FSMO roles, replication and real-world
+troubleshooting.
 
-### Upcoming learning resources
-
-Comprehensive Active Directory Interview Preparation will be
-published separately as part of this learning series.
-
-Prepared by **Nisar Muhammad**
-
-[Follow on Instagram](https://www.instagram.com/nisarmohammed/)
+![Status](https://img.shields.io/badge/Status-Coming_Soon-orange)
 
 <!-- DHCP-BONUS-END -->
