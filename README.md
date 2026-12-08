@@ -97,3 +97,44 @@ git clone https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days.git
 Use an isolated lab with no production data. Never publish passwords or expose directory services to the public internet. Review the [safety guidance](SAFETY.md) and [educational disclaimer](DISCLAIMER.md) before proceeding. Procedures were reviewed against official documentation. Live VM execution was not performed.
 
 Original educational documentation and posters are available under [Creative Commons Attribution 4.0 International](LICENSE). Credit Nisar Muhammad, link to the license and indicate changes when redistributing. Review [third-party notices](THIRD_PARTY_NOTICES.md) and [security reporting](SECURITY.md).
+
+<!-- DHCP-BONUS-START -->
+
+---
+
+## 🚀 Upcoming Bonus Lesson — DHCP Server
+
+![Status](https://img.shields.io/badge/Status-Coming_Soon-orange)
+
+### Learn DHCP Server — Complete Beginner's Guide
+
+Continue your Active Directory learning journey with a practical,
+step-by-step guide to Windows Server 2025 DHCP configuration.
+
+### What you will learn
+
+- DHCP fundamentals and the DORA process
+- Static vs. dynamic IP addressing
+- DHCP Server installation
+- DHCP authorization in Active Directory
+- IPv4 scopes, exclusions and reservations
+- DHCP options and client configuration
+- DHCP relay and failover fundamentals
+- PowerShell administration
+- Troubleshooting and production best practices
+
+### What's included
+
+- 📚 Free illustrated PDF study guide
+- 🎨 10 educational posters
+- 🖥️ Hands-on practical lab
+- 📝 Complete online Markdown guide
+- 🛠️ Troubleshooting and PowerShell reference
+
+> **Coming Soon!** This bonus lesson is currently under development.
+> It will continue using the same lab environment from our
+> Learn Active Directory in 15 Days series.
+
+Watch this repository for future updates and free learning resources.
+
+<!-- DHCP-BONUS-END -->
