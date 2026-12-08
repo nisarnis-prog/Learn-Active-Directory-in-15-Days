@@ -7,7 +7,25 @@ Prepared by **Nisar Muhammad** |
 
 ---
 
+## About Daily Tech Learning
+
+Daily Tech Learning is a free educational initiative created by Nisar Muhammad to help IT students, fresh graduates, IT support professionals and aspiring system administrators develop practical technical skills.
+
+Learn through illustrated study guides, visual lessons, hands-on labs, step-by-step implementation and real-world troubleshooting.
+
+**How to get started:** Choose a course below, select Start Visual Learning to study online, or download the free PDF for offline learning.
+
+All current and upcoming learning resources are available through this repository.
+
+---
+
 ## Learn Active Directory in 15 Days
+
+**What is Active Directory?**
+
+Active Directory Domain Services (AD DS) is Microsoft's directory service that helps organizations centrally manage users, computers, authentication, access permissions and security policies.
+
+This beginner-friendly course teaches you how to build your own Active Directory lab, configure DNS, create users and groups, join computers to a domain, manage shared folder permissions and implement Group Policy.
 
 <table>
 <tr>
@@ -62,6 +80,12 @@ Practical Lab Exercises
 ---
 
 ## Bonus 01 - Learn DHCP Server
+
+**What is DHCP?**
+
+Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses and network settings to computers and other network devices, reducing manual configuration and simplifying network administration.
+
+This course teaches you how to install, configure, manage and troubleshoot Windows DHCP Server. It covers scopes, reservations, DNS integration, lease management, DHCP relay, failover, backup and recovery.
 
 <table>
 <tr>
