@@ -102,39 +102,74 @@ Original educational documentation and posters are available under [Creative Com
 
 ---
 
-## 🚀 Upcoming Bonus Lesson — DHCP Server
+## Bonus 01 - Learn DHCP Server
 
-![Status](https://img.shields.io/badge/Status-Coming_Soon-orange)
+![Status](https://img.shields.io/badge/Status-Available-brightgreen)
+![Version](https://img.shields.io/badge/Version-v1.1.0-blue)
+![Cost](https://img.shields.io/badge/Cost-Free-brightgreen)
 
-### Learn DHCP Server — Complete Beginner's Guide
+### DHCP Server - Complete Beginner's Guide
 
 Continue your Active Directory learning journey with a practical,
-step-by-step guide to Windows Server 2025 DHCP configuration.
+step-by-step guide to Windows Server 2025 DHCP administration.
+
+**The complete DHCP study guide is now available for free.**
+
+| Guide details | Information |
+|---|---|
+| Version | v1.1.0 |
+| Pages | 25 |
+| Chapters | 23 |
+| Troubleshooting scenarios | 16 |
+| Educational posters | 10 + final CTA |
+| Server | Windows Server 2025 |
+| Client | Windows 11 Pro |
+
+### Free learning resources
+
+- [Read PDF Online](Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf)
+- [Download Free PDF](https://raw.githubusercontent.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/main/Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf)
+- [Complete Markdown Guide](Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.md)
+- [PowerShell Command Reference](Bonus-01-DHCP-Server/Guides/DHCP_Command_Reference.md)
+- [Lab Validation Checklist](Bonus-01-DHCP-Server/Guides/DHCP_Lab_Validation_Checklist.md)
+- [Troubleshooting Reference](Bonus-01-DHCP-Server/Guides/DHCP_Troubleshooting_Reference.md)
+- [All DHCP Lesson Posters](Bonus-01-DHCP-Server/Posters)
+- [Explore the Complete DHCP Learning Section](Bonus-01-DHCP-Server/README.md)
 
 ### What you will learn
 
 - DHCP fundamentals and the DORA process
 - Static vs. dynamic IP addressing
-- DHCP Server installation
+- DHCP Server installation and configuration
 - DHCP authorization in Active Directory
 - IPv4 scopes, exclusions and reservations
-- DHCP options and client configuration
-- DHCP relay and failover fundamentals
+- DHCP options and DNS integration
+- Client configuration and lease management
+- DHCP relay and multiple VLANs
+- DHCP failover and high availability
+- Secure DNS dynamic updates
+- DHCP backup, restoration and migration
 - PowerShell administration
-- Troubleshooting and production best practices
+- Real-world troubleshooting
+- Production security and best practices
 
-### What's included
+### Hands-on practical lab
 
-- 📚 Free illustrated PDF study guide
-- 🎨 10 educational posters
-- 🖥️ Hands-on practical lab
-- 📝 Complete online Markdown guide
-- 🛠️ Troubleshooting and PowerShell reference
+This bonus continues the original Active Directory lab using
+DC01, CLIENT01 and the ad.example.com domain.
 
-> **Coming Soon!** This bonus lesson is currently under development.
-> It will continue using the same lab environment from our
-> Learn Active Directory in 15 Days series.
+Advanced exercises require additional isolated lab infrastructure.
 
-Watch this repository for future updates and free learning resources.
+Procedures were reviewed against official documentation.
+Live Windows Server lab execution was not performed.
+
+### Upcoming learning resources
+
+Comprehensive Active Directory Interview Preparation will be
+published separately as part of this learning series.
+
+Prepared by **Nisar Muhammad**
+
+[Follow on Instagram](https://www.instagram.com/nisarmohammed/)
 
 <!-- DHCP-BONUS-END -->
