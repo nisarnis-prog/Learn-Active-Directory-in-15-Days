@@ -1,5 +1,9 @@
 # Daily Tech Learning
 
+<p align="center">
+<img src="Assets/Hero/Daily_Tech_Learning_Hero.svg" width="100%" alt="Daily Tech Learning">
+</p>
+
 **Free IT Learning Guides | Learn. Practice. Grow.**
 
 Prepared by **Nisar Muhammad** |
@@ -20,6 +24,10 @@ All current and upcoming learning resources are available through this repositor
 ---
 
 ## Learn Active Directory in 15 Days
+
+<p align="center">
+<img src="Assets/Hero/Active_Directory_Hero.svg" width="100%" alt="Learn Active Directory in 15 Days">
+</p>
 
 **What is Active Directory?**
 
@@ -80,6 +88,10 @@ Practical Lab Exercises
 ---
 
 ## Bonus 01 - Learn DHCP Server
+
+<p align="center">
+<img src="Assets/Hero/DHCP_Server_Hero.svg" width="100%" alt="Learn DHCP Server">
+</p>
 
 **What is DHCP?**
 
