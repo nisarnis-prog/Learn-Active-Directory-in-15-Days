@@ -23,34 +23,8 @@ GitHub’s PDF preview may show an error. If it does, use **Download Free PDF** 
 
 **[READ THE COMPLETE MARKDOWN GUIDE](Guides/Active_Directory_15_Days_Complete_Beginners_Guide.md)**
 
-<!-- POSTER-SHORTCUTS-START -->
+**[START AD VISUAL LEARNING — 15 DAYS, ALL POSTERS AND PRACTICAL GUIDES](Guides/Active_Directory_15_Days_Complete_Beginners_Guide.md)**
 
-## Free Visual Learning Posters
-
-Study the lessons visually or download the posters for offline learning.
-
-<table>
-<tr>
-<td align="center" width="50%">
-<h3>Active Directory</h3>
-<p>15 Days - 15 Learning Posters</p>
-<a href="Posters/">
-<img src="https://img.shields.io/badge/VIEW_AD_POSTERS-0969DA?style=for-the-badge" alt="View AD Posters">
-</a>
-<p><a href="Posters/">Browse all 15 AD posters</a></p>
-</td>
-<td align="center" width="50%">
-<h3>DHCP Server</h3>
-<p>10 Lessons + Final CTA Poster</p>
-<a href="Bonus-01-DHCP-Server/Posters/">
-<img src="https://img.shields.io/badge/VIEW_DHCP_POSTERS-00897B?style=for-the-badge" alt="View DHCP Posters">
-</a>
-<p><a href="Bonus-01-DHCP-Server/Posters/">Browse all 11 DHCP posters</a></p>
-</td>
-</tr>
-</table>
-
-<!-- POSTER-SHORTCUTS-END -->
 
 
 ### What’s inside the guide
@@ -132,71 +106,26 @@ Original educational documentation and posters are available under [Creative Com
 
 ---
 
-## Bonus 01 - Learn DHCP Server
+## Bonus 01 — Learn DHCP Server
 
 <table>
 <tr>
 <td width="30%" valign="top">
-<a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">
-<img src="Bonus-01-DHCP-Server/Assets/DHCP_Guide_Cover.png" width="260" alt="DHCP Server Complete Beginner's Guide">
-</a>
+<a href="Bonus-01-DHCP-Server/Guides/DHCP_10_Lesson_Visual_Learning_Guide.md"><img src="Bonus-01-DHCP-Server/Assets/DHCP_Guide_Cover.png" width="260" alt="DHCP Server complete beginner guide cover"></a>
 </td>
 <td valign="top">
-<h3>DHCP Server - Complete Beginner's Guide</h3>
-
-<p>
-<a href="Bonus-01-DHCP-Server/Posters/">
-<img src="https://img.shields.io/badge/VIEW_DHCP_POSTERS-00897B?style=for-the-badge" alt="View DHCP Posters">
-</a>
-</p>
-
-
-<img src="https://img.shields.io/badge/Status-Available-brightgreen" alt="Available">
-<img src="https://img.shields.io/badge/Version-1.1.0-blue" alt="Version">
-<img src="https://img.shields.io/badge/Cost-Free-brightgreen" alt="Free">
-
-<p><strong>From Zero Knowledge to Hands-on Practice</strong></p>
-
-<p>Learn how to install, configure, manage and troubleshoot DHCP Server using Windows Server 2025 and Windows 11 Pro.</p>
-
-<p>
-<strong>25</strong> Pages |
-<strong>23</strong> Chapters<br>
-<strong>10</strong> Visual Lessons |
-<strong>16</strong> Troubleshooting Scenarios
-</p>
-
-<p>Includes practical labs, PowerShell commands, DHCP relay, failover, reservations, backup and recovery.</p>
-
-<p>
-<a href="Bonus-01-DHCP-Server/README.md">
-<img src="https://img.shields.io/badge/Explore_Complete_Guide-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Explore Complete Guide">
-</a>
-</p>
-
-<p>
-<a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">
-<img src="https://img.shields.io/badge/Read_PDF-00897B?style=for-the-badge" alt="Read PDF">
-</a>
-<a href="https://raw.githubusercontent.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/main/Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">
-<img src="https://img.shields.io/badge/Download_PDF-374151?style=for-the-badge" alt="Download PDF">
-</a>
-</p>
-
+<h3>DHCP Server — Complete Beginner's Guide</h3>
+<p>10 visual lessons with practical explanations and approved posters, plus a 25-page PDF and 23-chapter advanced reference. Windows Server 2025 and Windows 11 Pro isolated lab.</p>
+<p><strong><a href="Bonus-01-DHCP-Server/Guides/DHCP_10_Lesson_Visual_Learning_Guide.md">START DHCP VISUAL LEARNING — ALL 10 LESSONS</a></strong></p>
+<p><a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.md">Read the Complete 23-Chapter Technical Guide</a></p>
+<p><a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">Read PDF Online</a> · <a href="https://raw.githubusercontent.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/main/Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">Download Free PDF</a></p>
+<p><a href="Bonus-01-DHCP-Server/README.md">Extra DHCP Resources and Lab References</a></p>
 </td>
 </tr>
 </table>
 
----
+## Upcoming — Active Directory Interview Preparation
 
-## Upcoming Learning Resources
-
-### Active Directory Interview Preparation
-
-A comprehensive interview preparation guide covering Active Directory,
-DNS, DHCP, Group Policy, FSMO roles, replication and real-world
-troubleshooting.
-
-![Status](https://img.shields.io/badge/Status-Coming_Soon-orange)
+A separate guide covering interview questions, practical administration, DNS, DHCP, Group Policy, replication and troubleshooting is planned.
 
 <!-- DHCP-BONUS-END -->

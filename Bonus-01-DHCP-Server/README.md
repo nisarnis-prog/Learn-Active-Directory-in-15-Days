@@ -26,6 +26,9 @@ Instagram: [@nisarmohammed](https://www.instagram.com/nisarmohammed/)
 
 ### Study resources
 
+**[Start 10-Lesson Visual Learning Guide](Guides/DHCP_10_Lesson_Visual_Learning_Guide.md)**
+
+
 - [Read PDF Online](Guides/DHCP_Server_Complete_Beginners_Guide.pdf)
 - [Download Free PDF](https://raw.githubusercontent.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/main/Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf)
 - [Complete Markdown Guide](Guides/DHCP_Server_Complete_Beginners_Guide.md)
@@ -88,19 +91,11 @@ isolated lab infrastructure.
 
 ---
 
-## Lesson Posters
+## Visual Learning — 10 Lessons on One Page
 
-- [Lesson 01 What Is DHCP](Posters/Lesson_01_What_Is_DHCP.png)
-- [Lesson 02 Static IP vs Dynamic IP](Posters/Lesson_02_Static_IP_vs_Dynamic_IP.png)
-- [Lesson 03 How DHCP Works](Posters/Lesson_03_How_DHCP_Works.png)
-- [Lesson 04 Install DHCP Server](Posters/Lesson_04_Install_DHCP_Server.png)
-- [Lesson 05 Authorize DHCP In Active Directory](Posters/Lesson_05_Authorize_DHCP_In_Active_Directory.png)
-- [Lesson 06 Create Your First DHCP Scope](Posters/Lesson_06_Create_Your_First_DHCP_Scope.png)
-- [Lesson 07 Configure DHCP Scope Options](Posters/Lesson_07_Configure_DHCP_Scope_Options.png)
-- [Lesson 08 Configure And Test Your Client](Posters/Lesson_08_Configure_And_Test_Your_Client.png)
-- [Lesson 09 DHCP Reservations And Management](Posters/Lesson_09_DHCP_Reservations_And_Management.png)
-- [Lesson 10 DHCP Troubleshooting](Posters/Lesson_10_DHCP_Troubleshooting.png)
-- [Lesson 11 CTA DHCP](Posters/Lesson_11_CTA_DHCP.png)
+**[START THE SCROLLABLE DHCP VISUAL LEARNING GUIDE](Guides/DHCP_10_Lesson_Visual_Learning_Guide.md)**
+
+See all 10 approved educational posters with explanations, hands-on exercises, command examples and verification steps on one page. The final CTA poster is available at the end of the guide.
 
 ---
 
