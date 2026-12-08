@@ -1,131 +1,139 @@
-# Learn Active Directory in 15 Days
+# Daily Tech Learning
 
-**Complete Beginner's Guide · From Zero Knowledge to Hands-on Practice**
+**Free IT Learning Guides | Learn. Practice. Grow.**
 
-Prepared by Nisar Muhammad · [@nisarmohammed](https://www.instagram.com/nisarmohammed/)
-
-# 📘 FREE COMPLETE BEGINNER'S GUIDE
-
-## 51-Page Illustrated Step-by-Step Practical Guide
-
-Start from zero and learn Active Directory by building and testing your own isolated virtual lab. Follow the illustrated steps from Windows setup through your first domain, domain join, file shares, and Group Policy.
-
-<table>
-  <tr>
-    <td align="center"><h3><a href="https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/blob/main/Guides/Active_Directory_15_Days_Complete_Beginners_Guide.pdf">READ PDF ONLINE</a></h3></td>
-    <td align="center"><h3><a href="https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/releases/download/v1.0.0/Active_Directory_15_Days_Complete_Beginners_Guide.pdf">DOWNLOAD FREE PDF</a></h3></td>
-  </tr>
-</table>
-
-GitHub’s PDF preview may show an error. If it does, use **Download Free PDF** above or read the Markdown edition below.
-
-<a href="https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/blob/main/Guides/Active_Directory_15_Days_Complete_Beginners_Guide.pdf"><img src="Guides/Beginner_Guide_Cover.png" width="228" alt="Cover of Learn Active Directory in 15 Days, Complete Beginner’s Guide"></a>
-
-**[READ THE COMPLETE MARKDOWN GUIDE](Guides/Active_Directory_15_Days_Complete_Beginners_Guide.md)**
-
-**[START AD VISUAL LEARNING — 15 DAYS, ALL POSTERS AND PRACTICAL GUIDES](Guides/Active_Directory_15_Days_Complete_Beginners_Guide.md)**
-
-
-
-### What’s inside the guide
-
-- **Build your own Active Directory lab** with Windows Server 2025 and Windows 11 Pro. Follow the installation and configuration steps for Hyper-V or VirtualBox.
-- **Configure Active Directory and DNS.** Create organizational units, users, and security groups, then join a Windows computer to the domain.
-- **Set shared folder and NTFS permissions** and configure and verify Group Policy.
-- **Follow the complete 15-day learning roadmap**, with a practical exercise in each chapter, troubleshooting scenarios with diagnostic and resolution steps, and a command reference.
-
-The lab uses the reserved documentation domain ad.example.com. Windows interfaces are simplified teaching illustrations. Examples show expected results.
-
-## Who this is for
-
-IT students, graduates, helpdesk and desktop support professionals, career switchers and aspiring system administrators. The first three lessons require no server, domain or virtualization experience.
-
-## What you will learn
-
-- Explain Windows workgroups, domains, controllers and DNS.
-- Install and prepare two VMs, then build a working lab domain.
-- Create organizational units, domain users and security groups.
-- Join a Windows computer, test shared folder permissions and verify a Group Policy.
-- Use a small set of commands to investigate sign-in, DNS and policy problems.
-
-## Requirements and lab architecture
-
-Use a compatible x64 host with hardware virtualization, roughly 16 GB RAM, 120–150 GB free SSD space plus working room, and either Hyper-V or Oracle VirtualBox. Obtain [official Windows media and licensing information](Resources/Official_Download_Links.md). The Windows Server 2025 evaluation and a legitimately licensed Windows 11 Pro VM follow the same isolated virtual network throughout the course.
-
-| Machine | Role | Lab IPv4 | Preferred DNS after deployment |
-|---|---|---|---|
-| DC01 | Windows Server 2025 Standard Evaluation with Desktop Experience, AD DS and DNS | 192.168.50.10 | 192.168.50.10 |
-| CLIENT01 | Windows 11 Pro | 192.168.50.20 | 192.168.50.10 |
-
-Use subnet mask 255.255.255.0 with a blank gateway. Both VMs use one Hyper-V Private Switch or VirtualBox Internal Network. The course uses ad.example.com with the short name AD. See the [lab configuration](Resources/Lab_Configuration.md) for exact values and the [lab preparation checklist](Checklists/Lab_Preparation_Checklist.md) before installing anything.
-
-## How to follow the course
-
-1. Choose **Code → Download ZIP** at the top of this repository and extract it, or clone it using the command below.
-2. Start with Day 01. Read each poster and lesson, then complete the exercise and verification before proceeding.
-3. Keep the guide and troubleshooting table open while you work. Use the final validation checklist to confirm the course outcomes.
-
-~~~bash
-git clone https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days.git
-~~~
-
-## 15-day roadmap
-
-| Day | Lesson | Approved poster |
-|---|---|---|
-| Day 01 | [What is Active Directory?](Lessons/Day_01_What_Is_Active_Directory.md) | [PNG](Posters/Day_01_What_Is_Active_Directory.png) |
-| Day 02 | [Workgroup vs Domain](Lessons/Day_02_Workgroup_vs_Domain.md) | [PNG](Posters/Day_02_Workgroup_vs_Domain.png) |
-| Day 03 | [What is a Domain Controller?](Lessons/Day_03_What_Is_A_Domain_Controller.md) | [PNG](Posters/Day_03_What_Is_A_Domain_Controller.png) |
-| Day 04 | [Build Your Own AD Lab](Lessons/Day_04_Build_Your_Own_AD_Lab.md) | [PNG](Posters/Day_04_Build_Your_Own_AD_Lab.png) |
-| Day 05 | [Install Windows Server](Lessons/Day_05_Install_Windows_Server.md) | [PNG](Posters/Day_05_Install_Windows_Server.png) |
-| Day 06 | [Install Active Directory](Lessons/Day_06_Install_Active_Directory.md) | [PNG](Posters/Day_06_Install_Active_Directory.png) |
-| Day 07 | [Understanding DNS](Lessons/Day_07_Understanding_DNS.md) | [PNG](Posters/Day_07_Understanding_DNS.png) |
-| Day 08 | [Active Directory Structure](Lessons/Day_08_Active_Directory_Structure.md) | [PNG](Posters/Day_08_Active_Directory_Structure.png) |
-| Day 09 | [Create Your First OU](Lessons/Day_09_Create_Your_First_OU.md) | [PNG](Posters/Day_09_Create_Your_First_OU.png) |
-| Day 10 | [Create Your First AD User](Lessons/Day_10_Create_Your_First_AD_User.md) | [PNG](Posters/Day_10_Create_Your_First_AD_User.png) |
-| Day 11 | [Join a Computer to the Domain](Lessons/Day_11_Join_A_Computer_To_The_Domain.md) | [PNG](Posters/Day_11_Join_A_Computer_To_The_Domain.png) |
-| Day 12 | [Active Directory Groups](Lessons/Day_12_Active_Directory_Groups.md) | [PNG](Posters/Day_12_Active_Directory_Groups.png) |
-| Day 13 | [Shared Folder Permissions](Lessons/Day_13_Shared_Folder_Permissions.md) | [PNG](Posters/Day_13_Shared_Folder_Permissions.png) |
-| Day 14 | [Create Your First Group Policy](Lessons/Day_14_Create_Your_First_Group_Policy.md) | [PNG](Posters/Day_14_Create_Your_First_Group_Policy.png) |
-| Day 15 | [Daily AD Administration](Lessons/Day_15_Daily_AD_Administration.md) | [PNG](Posters/Day_15_Daily_AD_Administration.png) |
-
-## Help and reference
-
-- [Troubleshooting guide](Resources/Troubleshooting_Guide.md)
-- [Command reference](Resources/Command_Reference.md) and [glossary](Resources/Glossary.md)
-- [Daily learning checklist](Checklists/Daily_Learning_Checklist.md) and [final lab validation](Checklists/Final_Lab_Validation.md)
-- [Microsoft Learn AD DS overview](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/active-directory-domain-services) and [official installation guidance](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100-)
-
-## Safety and rights
-
-Use an isolated lab with no production data. Never publish passwords or expose directory services to the public internet. Review the [safety guidance](SAFETY.md) and [educational disclaimer](DISCLAIMER.md) before proceeding. Procedures were reviewed against official documentation. Live VM execution was not performed.
-
-Original educational documentation and posters are available under [Creative Commons Attribution 4.0 International](LICENSE). Credit Nisar Muhammad, link to the license and indicate changes when redistributing. Review [third-party notices](THIRD_PARTY_NOTICES.md) and [security reporting](SECURITY.md).
-
-<!-- DHCP-BONUS-START -->
+Prepared by **Nisar Muhammad** |
+[@nisarmohammed](https://www.instagram.com/nisarmohammed/)
 
 ---
 
-## Bonus 01 — Learn DHCP Server
+## Learn Active Directory in 15 Days
 
 <table>
 <tr>
 <td width="30%" valign="top">
-<a href="Bonus-01-DHCP-Server/Guides/DHCP_10_Lesson_Visual_Learning_Guide.md"><img src="Bonus-01-DHCP-Server/Assets/DHCP_Guide_Cover.png" width="260" alt="DHCP Server complete beginner guide cover"></a>
+<a href="Guides/Active_Directory_15_Days_Complete_Beginners_Guide.md">
+<img src="Guides/Beginner_Guide_Cover.png" width="260" alt="Active Directory Complete Beginner's Guide">
+</a>
 </td>
 <td valign="top">
-<h3>DHCP Server — Complete Beginner's Guide</h3>
-<p>10 visual lessons with practical explanations and approved posters, plus a 25-page PDF and 23-chapter advanced reference. Windows Server 2025 and Windows 11 Pro isolated lab.</p>
-<p><strong><a href="Bonus-01-DHCP-Server/Guides/DHCP_10_Lesson_Visual_Learning_Guide.md">START DHCP VISUAL LEARNING — ALL 10 LESSONS</a></strong></p>
-<p><a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.md">Read the Complete 23-Chapter Technical Guide</a></p>
-<p><a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">Read PDF Online</a> · <a href="https://raw.githubusercontent.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/main/Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">Download Free PDF</a></p>
-<p><a href="Bonus-01-DHCP-Server/README.md">Extra DHCP Resources and Lab References</a></p>
+
+<h3>Active Directory - Complete Beginner's Guide</h3>
+
+<img src="https://img.shields.io/badge/Status-Available-22863A" alt="Available">
+<img src="https://img.shields.io/badge/Version-1.0.0-0969DA" alt="Version 1.0.0">
+<img src="https://img.shields.io/badge/Cost-Free-22863A" alt="Free">
+
+<p><strong>From Zero Knowledge to Hands-on Practice</strong></p>
+
+<p>Learn Active Directory using Windows Server 2025 and Windows 11 Pro.</p>
+
+<p>
+<strong>51</strong> Pages |
+<strong>15</strong> Chapters<br>
+<strong>15</strong> Visual Lessons |
+Practical Lab Exercises
+</p>
+
+<p>
+<a href="Guides/Active_Directory_15_Days_Complete_Beginners_Guide.md">
+<img src="https://img.shields.io/badge/START_VISUAL_LEARNING-0969DA?style=for-the-badge" alt="Start Visual Learning">
+</a>
+</p>
+
+<p>
+<a href="Guides/Active_Directory_15_Days_Complete_Beginners_Guide.pdf">
+<img src="https://img.shields.io/badge/READ_PDF-00897B?style=for-the-badge" alt="Read PDF">
+</a>
+<a href="https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/releases/download/v1.0.0/Active_Directory_15_Days_Complete_Beginners_Guide.pdf">
+<img src="https://img.shields.io/badge/DOWNLOAD_PDF-374151?style=for-the-badge" alt="Download PDF">
+</a>
+</p>
+
+<p>
+<a href="Resources/">Additional Resources</a> |
+<a href="Checklists/">Lab Checklists</a>
+</p>
+
 </td>
 </tr>
 </table>
 
-## Upcoming — Active Directory Interview Preparation
+---
 
-A separate guide covering interview questions, practical administration, DNS, DHCP, Group Policy, replication and troubleshooting is planned.
+## Bonus 01 - Learn DHCP Server
 
-<!-- DHCP-BONUS-END -->
+<table>
+<tr>
+<td width="30%" valign="top">
+<a href="Bonus-01-DHCP-Server/Guides/DHCP_10_Lesson_Visual_Learning_Guide.md">
+<img src="Bonus-01-DHCP-Server/Assets/DHCP_Guide_Cover.png" width="260" alt="DHCP Server Complete Beginner's Guide">
+</a>
+</td>
+<td valign="top">
+
+<h3>DHCP Server - Complete Beginner's Guide</h3>
+
+<img src="https://img.shields.io/badge/Status-Available-22863A" alt="Available">
+<img src="https://img.shields.io/badge/Version-1.1.0-0969DA" alt="Version 1.1.0">
+<img src="https://img.shields.io/badge/Cost-Free-22863A" alt="Free">
+
+<p><strong>From Zero Knowledge to Hands-on Practice</strong></p>
+
+<p>Learn DHCP administration using Windows Server 2025.</p>
+
+<p>
+<strong>25</strong> Pages |
+<strong>23</strong> Chapters<br>
+<strong>10</strong> Visual Lessons |
+<strong>16</strong> Troubleshooting Scenarios
+</p>
+
+<p>
+<a href="Bonus-01-DHCP-Server/Guides/DHCP_10_Lesson_Visual_Learning_Guide.md">
+<img src="https://img.shields.io/badge/START_VISUAL_LEARNING-0969DA?style=for-the-badge" alt="Start Visual Learning">
+</a>
+</p>
+
+<p>
+<a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">
+<img src="https://img.shields.io/badge/READ_PDF-00897B?style=for-the-badge" alt="Read PDF">
+</a>
+<a href="https://raw.githubusercontent.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/main/Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.pdf">
+<img src="https://img.shields.io/badge/DOWNLOAD_PDF-374151?style=for-the-badge" alt="Download PDF">
+</a>
+</p>
+
+<p>
+<a href="Bonus-01-DHCP-Server/Guides/DHCP_Server_Complete_Beginners_Guide.md">Complete Technical Guide</a> |
+<a href="Bonus-01-DHCP-Server/README.md">Additional Resources</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## Upcoming Learning Resources
+
+### Active Directory Interview Preparation
+
+![Coming Soon](https://img.shields.io/badge/Status-Coming_Soon-E69500)
+
+Interview questions, practical scenarios and real-world troubleshooting.
+
+---
+
+## License and Safety
+
+Free educational resources for isolated learning environments.
+Procedures are documentation-reviewed; live lab validation is not claimed.
+
+[CC BY 4.0 License](LICENSE) |
+[Safety](SAFETY.md) |
+[Disclaimer](DISCLAIMER.md) |
+[Security](SECURITY.md) |
+[Third-Party Notices](THIRD_PARTY_NOTICES.md)
+
+Follow [@nisarmohammed](https://www.instagram.com/nisarmohammed/) for more free IT learning resources.
