@@ -23,6 +23,36 @@ GitHub’s PDF preview may show an error. If it does, use **Download Free PDF** 
 
 **[READ THE COMPLETE MARKDOWN GUIDE](Guides/Active_Directory_15_Days_Complete_Beginners_Guide.md)**
 
+<!-- POSTER-SHORTCUTS-START -->
+
+## Free Visual Learning Posters
+
+Study the lessons visually or download the posters for offline learning.
+
+<table>
+<tr>
+<td align="center" width="50%">
+<h3>Active Directory</h3>
+<p>15 Days - 15 Learning Posters</p>
+<a href="Posters/">
+<img src="https://img.shields.io/badge/VIEW_AD_POSTERS-0969DA?style=for-the-badge" alt="View AD Posters">
+</a>
+<p><a href="Posters/">Browse all 15 AD posters</a></p>
+</td>
+<td align="center" width="50%">
+<h3>DHCP Server</h3>
+<p>10 Lessons + Final CTA Poster</p>
+<a href="Bonus-01-DHCP-Server/Posters/">
+<img src="https://img.shields.io/badge/VIEW_DHCP_POSTERS-00897B?style=for-the-badge" alt="View DHCP Posters">
+</a>
+<p><a href="Bonus-01-DHCP-Server/Posters/">Browse all 11 DHCP posters</a></p>
+</td>
+</tr>
+</table>
+
+<!-- POSTER-SHORTCUTS-END -->
+
+
 ### What’s inside the guide
 
 - **Build your own Active Directory lab** with Windows Server 2025 and Windows 11 Pro. Follow the installation and configuration steps for Hyper-V or VirtualBox.
@@ -113,6 +143,13 @@ Original educational documentation and posters are available under [Creative Com
 </td>
 <td valign="top">
 <h3>DHCP Server - Complete Beginner's Guide</h3>
+
+<p>
+<a href="Bonus-01-DHCP-Server/Posters/">
+<img src="https://img.shields.io/badge/VIEW_DHCP_POSTERS-00897B?style=for-the-badge" alt="View DHCP Posters">
+</a>
+</p>
+
 
 <img src="https://img.shields.io/badge/Status-Available-brightgreen" alt="Available">
 <img src="https://img.shields.io/badge/Version-1.1.0-blue" alt="Version">
