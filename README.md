@@ -217,6 +217,15 @@ This beginner-friendly course teaches DNS installation, configuration, managemen
 
 ## Upcoming Learning Resources
 
+### Group Policy - 15 Days
+
+![Status](https://img.shields.io/badge/Status-Coming_Soon-orange)
+
+Learn Group Policy from scratch, including GPO creation, configuration, security policies, practical administration and troubleshooting.
+
+---
+
+
 ### Active Directory Interview Preparation
 
 ![Coming Soon](https://img.shields.io/badge/Status-Coming_Soon-E69500)
