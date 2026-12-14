@@ -151,6 +151,70 @@ This course teaches you how to install, configure, manage and troubleshoot Windo
 
 ---
 
+## Bonus 02 - Learn DNS Server
+
+<p align="center">
+<img src="Assets/Hero/DNS_Server_Hero.svg" width="100%" alt="Learn DNS Server from Scratch in 10 Days">
+</p>
+
+**What is DNS?**
+
+The Domain Name System (DNS) translates hostnames into IP addresses and helps computers locate network resources and services.
+
+This beginner-friendly course teaches DNS installation, configuration, management, security and troubleshooting using Windows Server 2025. It includes standalone DNS exercises and Active Directory-integrated DNS.
+
+<table>
+<tr>
+<td width="30%" valign="top">
+<a href="Bonus-02-DNS-Server/Guides/Visual.md">
+<img src="Bonus-02-DNS-Server/Assets/Cover.png" width="260" alt="DNS Server Complete Beginner's Guide">
+</a>
+</td>
+<td valign="top">
+
+<h3>DNS Server - Complete Beginner's Guide</h3>
+
+<img src="https://img.shields.io/badge/Status-Available-22863A" alt="Available">
+<img src="https://img.shields.io/badge/Version-1.2.0-0969DA" alt="Version 1.2.0">
+<img src="https://img.shields.io/badge/Cost-Free-22863A" alt="Free">
+
+<p><strong>From Zero Knowledge to Hands-on Practice</strong></p>
+
+<p>Learn DNS administration using Windows Server 2025 and Windows 11.</p>
+
+<p>
+<strong>51</strong> Pages |
+<strong>10</strong> Guided Lessons<br>
+<strong>24</strong> Troubleshooting Scenarios |
+<strong>50</strong> Interview Questions
+</p>
+
+<p>
+<a href="Bonus-02-DNS-Server/Guides/Visual.md">
+<img src="https://img.shields.io/badge/START_VISUAL_LEARNING-0969DA?style=for-the-badge" alt="Start Visual Learning">
+</a>
+</p>
+
+<p>
+<a href="Bonus-02-DNS-Server/Guides/DNS_Server_10_Days.pdf">
+<img src="https://img.shields.io/badge/READ_PDF-00897B?style=for-the-badge" alt="Read PDF">
+</a>
+<a href="https://raw.githubusercontent.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/main/Bonus-02-DNS-Server/Guides/DNS_Server_10_Days.pdf">
+<img src="https://img.shields.io/badge/DOWNLOAD_PDF-374151?style=for-the-badge" alt="Download PDF">
+</a>
+</p>
+
+<p>
+<a href="Bonus-02-DNS-Server/Guides/Guide.md">Complete Technical Guide</a> |
+<a href="Bonus-02-DNS-Server/README.md">Additional Resources</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
 ## Upcoming Learning Resources
 
 ### Active Directory Interview Preparation

@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.2.0] - 2026-12-15
+
+### Added
+
+- Bonus 02: Learn DNS Server from Scratch in 10 Days.
+- 51-page illustrated PDF guide.
+- 10 educational posters and visual learning guide.
+- 24 troubleshooting scenarios and solutions.
+- 50 interview questions and answers.
+- Standalone and Active Directory-integrated DNS exercises.
+- DNS course card and hero banner.
+
+Procedures are documentation-reviewed, not live-lab validated.
+
+
 Prepared by Nisar Muhammad
 
 ## v1.0.0 — 2026-12-08
