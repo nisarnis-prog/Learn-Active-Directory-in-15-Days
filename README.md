@@ -215,20 +215,68 @@ This beginner-friendly course teaches DNS installation, configuration, managemen
 
 ---
 
-## Bonus 03 | Group Policy in 15 Days
+## Bonus 03 - Learn Group Policy
 
-![Status](https://img.shields.io/badge/Status-Available-22863A)
-![Version](https://img.shields.io/badge/Version-1.0.0-0969DA)
-![Cost](https://img.shields.io/badge/Cost-Free-22863A)
+<p align="center">
+<img src="Assets/Hero/Group_Policy_Hero.svg" width="100%" alt="Learn Group Policy from Scratch in 15 Days">
+</p>
 
+**What is Group Policy?**
 
-[![Group Policy guide card](Bonus-03-Group-Policy/Assets/Hero.png)](Bonus-03-Group-Policy/README.md)
+Group Policy is a Windows management technology that allows IT administrators to centrally configure security settings, user preferences, computer configurations and organizational policies.
 
-33 PDF pages · 15 guided lessons · 30 troubleshooting scenarios · 50 interview questions · 15 exercises
+This beginner-friendly course teaches you how to create, configure, manage and troubleshoot Group Policy Objects (GPOs), including software deployment, drive mapping, security filtering, policy inheritance, backup and recovery.
 
-[![START VISUAL LEARNING](Bonus-03-Group-Policy/Assets/visual.png)](Bonus-03-Group-Policy/Guides/Visual.md)
-[![READ PDF GUIDE](Bonus-03-Group-Policy/Assets/read.png)](Bonus-03-Group-Policy/Guides/Group_Policy_15_Days_Complete_Beginners_Guide.pdf)
-[![DOWNLOAD PDF](Bonus-03-Group-Policy/Assets/download.png)](https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/releases/download/group-policy-v1.0.0/Group_Policy_15_Days_Complete_Beginners_Guide.pdf)
+<table>
+<tr>
+<td width="30%" valign="top">
+<a href="Bonus-03-Group-Policy/Guides/Visual.md">
+<img src="Bonus-03-Group-Policy/Assets/Cover.png" width="260" alt="Group Policy Complete Beginner's Guide">
+</a>
+</td>
+<td valign="top">
+
+<h3>Group Policy - Complete Beginner's Guide</h3>
+
+<img src="https://img.shields.io/badge/Status-Available-22863A" alt="Available">
+<img src="https://img.shields.io/badge/Version-1.0.0-0969DA" alt="Version 1.0.0">
+<img src="https://img.shields.io/badge/Cost-Free-22863A" alt="Free">
+
+<p><strong>From Zero Knowledge to Hands-on Practice</strong></p>
+
+<p>Learn Group Policy administration using Windows Server 2025 and Windows 11.</p>
+
+<p>
+<strong>33</strong> Pages |
+<strong>15</strong> Guided Lessons<br>
+<strong>30</strong> Troubleshooting Scenarios |
+<strong>50</strong> Interview Questions<br>
+<strong>15</strong> Practical Exercises
+</p>
+
+<p>
+<a href="Bonus-03-Group-Policy/Guides/Visual.md">
+<img src="https://img.shields.io/badge/START_VISUAL_LEARNING-0969DA?style=for-the-badge" alt="Start Visual Learning">
+</a>
+</p>
+
+<p>
+<a href="Bonus-03-Group-Policy/Guides/Group_Policy_15_Days_Complete_Beginners_Guide.pdf">
+<img src="https://img.shields.io/badge/READ_PDF-00897B?style=for-the-badge" alt="Read PDF">
+</a>
+<a href="https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/releases/download/group-policy-v1.0.0/Group_Policy_15_Days_Complete_Beginners_Guide.pdf">
+<img src="https://img.shields.io/badge/DOWNLOAD_PDF-374151?style=for-the-badge" alt="Download PDF">
+</a>
+</p>
+
+<p>
+<a href="Bonus-03-Group-Policy/Guides/Guide.md">Complete Technical Guide</a> |
+<a href="Bonus-03-Group-Policy/README.md">Additional Resources</a>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 

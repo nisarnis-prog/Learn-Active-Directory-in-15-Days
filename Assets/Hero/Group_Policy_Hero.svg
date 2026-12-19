@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2239"/>
+      <stop offset="100%" stop-color="#145A46"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+  <rect x="42" y="40" width="7" height="200" rx="3" fill="#A7F3D0"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="75" y="66" font-size="21" font-weight="bold" fill="#A7F3D0">DAILY TECH LEARNING / BONUS 03</text>
+    <text x="75" y="123" font-size="45" font-weight="bold" fill="#FFFFFF">Learn Group Policy</text>
+    <text x="75" y="174" font-size="40" font-weight="bold" fill="#FFFFFF">from Scratch in 15 Days</text>
+    <text x="75" y="216" font-size="21" fill="#D1FAE5">Windows Server 2025 | Free Complete Beginner's Guide</text>
+    <text x="75" y="248" font-size="17" fill="#A7F3D0">Prepared by Nisar Muhammad</text>
+  </g>
+
+  <g stroke="#A7F3D0" stroke-width="3" fill="none" stroke-linejoin="round">
+    <rect x="966" y="42" width="92" height="72" rx="10"/>
+    <path d="M1012 114v28 M910 142h204 M910 142v30 M1012 142v30 M1114 142v30"/>
+    <rect x="870" y="172" width="80" height="58" rx="8"/>
+    <rect x="972" y="172" width="80" height="58" rx="8"/>
+    <rect x="1074" y="172" width="80" height="58" rx="8"/>
+    <path d="M987 67h50 M987 82h50 M987 97h32"/>
+    <path d="M888 199l10 10 25-25 M990 199l10 10 25-25 M1092 199l10 10 25-25"/>
+  </g>
+</svg>
