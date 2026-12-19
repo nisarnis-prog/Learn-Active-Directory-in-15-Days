@@ -215,16 +215,24 @@ This beginner-friendly course teaches DNS installation, configuration, managemen
 
 ---
 
-## Upcoming Learning Resources
+## Bonus 03 | Group Policy in 15 Days
 
-### Group Policy - 15 Days
+![Status](https://img.shields.io/badge/Status-Available-22863A)
+![Version](https://img.shields.io/badge/Version-1.0.0-0969DA)
+![Cost](https://img.shields.io/badge/Cost-Free-22863A)
 
-![Status](https://img.shields.io/badge/Status-Coming_Soon-orange)
 
-Learn Group Policy from scratch, including GPO creation, configuration, security policies, practical administration and troubleshooting.
+[![Group Policy guide card](Bonus-03-Group-Policy/Assets/Hero.png)](Bonus-03-Group-Policy/README.md)
+
+33 PDF pages · 15 guided lessons · 30 troubleshooting scenarios · 50 interview questions · 15 exercises
+
+[![START VISUAL LEARNING](Bonus-03-Group-Policy/Assets/visual.png)](Bonus-03-Group-Policy/Guides/Visual.md)
+[![READ PDF GUIDE](Bonus-03-Group-Policy/Assets/read.png)](Bonus-03-Group-Policy/Guides/Group_Policy_15_Days_Complete_Beginners_Guide.pdf)
+[![DOWNLOAD PDF](Bonus-03-Group-Policy/Assets/download.png)](https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days/releases/download/group-policy-v1.0.0/Group_Policy_15_Days_Complete_Beginners_Guide.pdf)
 
 ---
 
+## Upcoming Learning Resources
 
 ### Active Directory Interview Preparation
 
